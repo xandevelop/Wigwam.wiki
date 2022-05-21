@@ -1,3 +1,3 @@
 Welcome to the Wigwam wiki!
 
-[Basic Usage](/basic-usage)
+[Basic Usage](/xandevelop/Wigwam/wiki/basic-usage)
