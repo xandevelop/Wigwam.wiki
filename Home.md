@@ -255,7 +255,8 @@ Post: At the end of this function, this condition will be fulfilled.
 Note: for style reasons I've put the post at the bottom of the test, but it can be placed anywhere.  However, it will always be run LAST even if put at the top of the function.
 
 Pre and Post conditions are viral in nature - for example:
-```test | I can contact
+```
+test | I can contact
 	open contact page
 	
 function | open contact page
@@ -270,7 +271,8 @@ Above, the open contact page does not have a precondition, but because it uses a
 Best practice would be to add the precondition to the open contact page function to make the expected behaviour clearer where possible.
 
 Pre and post conditions can also be used to determine which function to choose when they have the same name.  For example, if we have 2 pages with a submit button but the buttons have different selectors:
-``` test | I can log in
+```
+test | I can log in
 	open log in page
 	type credentials
 	click submit
