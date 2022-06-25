@@ -5,39 +5,37 @@
 | Text   | A plain text string with no special interpretation.  May include variables. |
 | Directory | A file directory on disk.  May be relative or absolute. |
 | Variable Name | The name of a variable that has been set.  May be in brackets or not, but will be emitted without. |
+| Time | An amount of time, specified in ms (so 1000 = 1 second), typically used for specifying wait times |
+| Number | A whole number expressed with digits 0-9 and no decimal places |
 
 #Command Reference
 ## General Instruction Commands
 
-| Command | Parameter 1 | Parameter 2 | Notes |
-| ------- | ----------- | ----------- | ----- |
-| Echo    | Text        |             | Print text to console |
-| Speak   | Text        | Directory   | Reads the given text out loud, saving an audio recording to the given directory for use in presentations.  Not supported in all implementations. |
-| Screenshot | Directory |            | Take a screenshot of the current screen and saves it to the given directory. Not supported in all implementations. |
-| Highlight | Target | Time | Highlight the given element on the screen for an optional amount of time
-| Unhighlight | Target | Turn highlight off for the given element
-| Start Timer |
-| Stop Timer |
-| Add Selection | Target | Text       | Add a selection of options to a multi-select control |
-| Check        |             |             | |
-
-| Close |
-| Edit Content |
-| Execute Script |
-| Open |
-| Pause |
+| Command          | Parameter 1   | Parameter 2 | Notes |
+| -------          | -----------   | ----------- | ----- |
+| Echo             | Text          |             | Print text to console |
+| Speak            | Text          | Directory   | Reads the given text out loud, saving an audio recording to the given directory for use in presentations.  Not supported in all implementations. |
+| Screenshot       | Directory     |             | Take a screenshot of the current screen and saves it to the given directory. Not supported in all implementations. |
+| Highlight        | Target        | Time        | Highlight the given element on the screen for an optional amount of time |
+| Unhighlight      | Target        |             | Turn highlight off for the given element |
+| Start Timer      | Variable Name |             | Start a timer and store how long it has been running into the given variable |
+| Stop Timer       | Variable Name |             | Stop a given timer |
+| Add Selection    | Target        | Text        | Add a selection of options to a multi-select control |
+| Check            | Target        |             | Checks a radio button or checkbox control |
+| Close            |
+| Edit Content     |
+| Execute Script   |
+| Open             |
+| Pause            |
 | Remove Selection |
-| Run Script |
-| Select |
-| Select Frame |
-| Select Window |
-| Send Keys |
-| Set Speed |
-| Set Window Size |
-
-| Submit |
-| Type |
-| Uncheck |
+| Run Script       |
+| Select           |
+| Select Frame     |
+| Select Window    |
+| Set Speed        |
+| Set Window Size  |
+| Submit           |
+| Uncheck          |
 
 ## Mouse
 | Command | Parameter 1 | Parameter 2 | Notes |
@@ -58,14 +56,16 @@
 ## Keyboard
 | Command | Parameter 1 | Parameter 2 | Notes |
 | ------- | ----------- | ----------- | ----- |
+| Type |
+| Send Keys |
 
 ## Prompts
 | Command | Parameter 1 | Parameter 2 | Notes |
 | ------- | ----------- | ----------- | ----- |
-| Choose cancel on current confirmation        |             |             | |
-| Choose Cancel on next confirmation        |             |             | |
-| Choose cancel on current prompt        |             |             | |
-| Choose cancel on next prompt        |             |             | |
+| Choose cancel on current confirmation        | 
+| Choose Cancel on next confirmation        |
+| Choose cancel on current prompt        |    
+| Choose cancel on next prompt        |       
 | Answer on visible prompt |
 | Choose cancel on visible prompt |
 | Choose cancel on visible confirmation | 
